@@ -45,6 +45,19 @@ main {
 .card {
   padding: 5%;
 }
+.product-visual {
+  width: 100%;
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f7f7f7, #ececec);
+}
+.product-icon {
+  font-size: 5rem;
+  color: #2f2f2f;
+}
 .card-body {
   display: flex;
   flex-direction: column;
